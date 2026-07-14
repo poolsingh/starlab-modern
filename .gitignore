@@ -1,0 +1,7 @@
+node_modules/
+data/crm.db
+data/crm.db-wal
+data/crm.db-shm
+*.log
+/tmp/
+.env

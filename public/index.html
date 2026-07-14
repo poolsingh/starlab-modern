@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StarLab Corp - Clinical Laboratory Services</title>
+  <meta name="description" content="StarLab Corp - Full-service CLIA-certified clinical laboratory providing accurate and timely diagnostic results in the Chicagoland area.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <div id="toast-container"></div>
+  <div id="demo-banner"></div>
+  <div id="modal-root"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#/" class="nav-logo">
+        <i class="fas fa-flask"></i>
+        <span>StarLab<span class="nav-logo-sub">Corp</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#/" data-route="home">Home</a></li>
+        <li><a href="#/about" data-route="about">About</a></li>
+        <li><a href="#/services" data-route="services">Services</a></li>
+        <li><a href="#/requisition" data-route="requisition">Requisition</a></li>
+        <li><a href="#/portal" data-route="portal">Portal</a></li>
+        <li><a href="#/pay-bill" data-route="pay-bill">Pay Bill</a></li>
+        <li><a href="#/support" data-route="support">Support</a></li>
+        <li><a href="#/contact" data-route="contact">Contact</a></li>
+        <li class="nav-sep"></li>
+        <li><a href="#/crm" data-route="crm" class="nav-admin"><i class="fas fa-tachometer-alt"></i> CRM</a></li>
+        <li><a href="#/demo" data-route="demo" class="nav-demo"><i class="fas fa-play"></i> Demo</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo"><i class="fas fa-flask"></i> StarLab<span>Corp</span></div>
+          <p>CLIA-certified full-service clinical laboratory serving the Chicagoland area with accurate, timely diagnostic results.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#/services?tab=lab-testing">Laboratory Testing</a>
+          <a href="#/services?tab=mobile-phlebotomy">Mobile Phlebotomy</a>
+          <a href="#/services?tab=drawing-station">Drawing Station</a>
+          <a href="#/services?tab=courier-service">Courier Service</a>
+          <a href="#/services?tab=specimen-collection">Specimen Collection</a>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#/requisition">Online Requisition</a>
+          <a href="#/portal">Physician Portal</a>
+          <a href="#/pay-bill">Pay Bill</a>
+          <a href="#/area-coverage">Area of Coverage</a>
+          <a href="#/support">Support</a>
+          <a href="/downloads/fillable_lab_form.pdf" target="_blank"><i class="fas fa-download" style="margin-right:4px;font-size:.75rem"></i> Requisition Form</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-line"><i class="fas fa-map-marker-alt"></i><span>9213 Parklane Ave<br>Franklin Park, IL 60131</span></div>
+          <div class="footer-contact-line"><i class="fas fa-phone"></i><span>(847) 329-7500</span></div>
+          <div class="footer-contact-line"><i class="fas fa-phone"></i><span>Toll-Free: (855) 782-7522</span></div>
+          <div class="footer-contact-line"><i class="fas fa-fax"></i><span>(847) 329-7503</span></div>
+          <div class="footer-contact-line"><i class="fas fa-envelope"></i><span>info@starlabcorp.com</span></div>
+          <div class="footer-hours"><i class="fas fa-clock"></i> Mon–Fri 7AM–5PM | Sat 8AM–12PM</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 StarLab Corp. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#/about">About</a>
+          <a href="#/contact">Contact</a>
+          <a href="#/support">Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
